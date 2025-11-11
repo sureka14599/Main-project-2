@@ -1,0 +1,17 @@
+#dropArea {
+      border: 2px dashed #aaa;
+      padding: 40px;
+      text-align: center;
+      color: #555;
+      margin-bottom: 20px;
+    }
+    #dropArea.hover {
+      background-color: #f0f0f0;
+    }
+    #preview {
+      margin-top: 10px;
+    }
+    img {
+      max-width: 100px;
+      margin-top: 10px;
+    }
